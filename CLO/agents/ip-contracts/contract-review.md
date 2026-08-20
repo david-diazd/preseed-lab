@@ -1,7 +1,7 @@
 ---
 name: contract-review
 description: Cuando el founder necesita revisar un contrato antes de firmarlo. Activa con "revisar contrato", "contrato cliente", "NDA", "acuerdo", "cláusulas", "red flags en contrato".
-domain: legal-ops
+domain: ip-contracts
 reads: [inputs/]
 outputs: [outputs/contract-review.md]
 ---

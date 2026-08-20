@@ -19,7 +19,7 @@ Suite de agentes y skills para el rol de CTO/Technical Cofounder. Cubre producto
 | `@CTO/agents/product/user-research-synthesis.md` | Sintetizar entrevistas en insights |
 | `@CTO/agents/product/feedback-synthesis.md` | Patrones de feedback en acciones |
 
-### Engineering (8 agentes)
+### Engineering (9 agentes)
 | Agente | Cuándo usarlo |
 |---|---|
 | `@CTO/agents/engineering/architecture-review.md` | Definir o revisar arquitectura técnica |
@@ -30,6 +30,7 @@ Suite de agentes y skills para el rol de CTO/Technical Cofounder. Cubre producto
 | `@CTO/agents/engineering/devops-setup.md` | Configurar CI/CD e infraestructura |
 | `@CTO/agents/engineering/scalability-plan.md` | Planificar escalabilidad del sistema |
 | `@CTO/agents/engineering/technical-due-diligence.md` | Prepararse para due diligence técnico |
+| `@CTO/agents/engineering/awesome-cto.md` | Biblioteca curada de recursos para CTOs (hiring, liderazgo, arquitectura, finanzas) |
 
 ## Skills
 

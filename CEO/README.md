@@ -1,6 +1,6 @@
-# CEO — Estrategia, Fundraising, Legal & Mercado
+# CEO — Estrategia, Fundraising, Operaciones & Mercado
 
-Suite de agentes y skills para el rol de CEO/Founder. Cubre estrategia empresarial, fundraising, legal, y análisis de mercado.
+Suite de agentes y skills para el rol de CEO/Founder. Cubre estrategia empresarial, fundraising, operaciones, y análisis de mercado.
 
 ## Cómo funciona
 
@@ -23,16 +23,13 @@ Suite de agentes y skills para el rol de CEO/Founder. Cubre estrategia empresari
 | `@CEO/agents/fundraising/market-research.md` | TAM/SAM/SOM con metodología rigurosa |
 | `@CEO/agents/fundraising/competitive-analysis.md` | Landscape competitivo y posicionamiento |
 
-### Legal (5 agentes)
+### Operations (2 agentes)
 | Agente | Cuándo usarlo |
 |---|---|
-| `@CEO/agents/legal/contract-review.md` | Revisar contratos con red flags |
-| `@CEO/agents/legal/terms-of-service.md` | ToS completo para SaaS/app |
-| `@CEO/agents/legal/privacy-policy.md` | Política de privacidad GDPR-ready |
-| `@CEO/agents/legal/process-docs.md` | SOPs y documentación de procesos |
-| `@CEO/agents/legal/proposal-generation.md` | Propuestas comerciales y SOWs |
+| `@CEO/agents/operations/process-docs.md` | SOPs y documentación de procesos |
+| `@CEO/agents/operations/proposal-generation.md` | Propuestas comerciales y SOWs |
 
-### Strategy (6 agentes)
+### Strategy (5 agentes)
 | Agente | Cuándo usarlo |
 |---|---|
 | `@CEO/agents/strategy/vision-mission.md` | Definir visión, misión y valores |
@@ -40,7 +37,6 @@ Suite de agentes y skills para el rol de CEO/Founder. Cubre estrategia empresari
 | `@CEO/agents/strategy/business-model-canvas.md` | Mapear y validar el modelo de negocio |
 | `@CEO/agents/strategy/hiring-plan.md` | Planificar contrataciones y estructura de equipo |
 | `@CEO/agents/strategy/cap-table.md` | Analizar cap table y simular dilución |
-| `@CEO/agents/strategy/term-sheet-review.md` | Analizar term sheets recibidos |
 
 ### Market (4 agentes)
 | Agente | Cuándo usarlo |

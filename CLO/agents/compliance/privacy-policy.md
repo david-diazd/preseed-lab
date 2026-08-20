@@ -1,7 +1,7 @@
 ---
 name: privacy-policy
 description: Cuando el founder necesita crear o revisar su política de privacidad. Activa con "política de privacidad", "privacy policy", "GDPR", "protección de datos", "LOPD", "tratamiento de datos".
-domain: legal-ops
+domain: compliance
 reads: [inputs/]
 outputs: [outputs/privacy-policy.md]
 ---

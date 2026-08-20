@@ -22,4 +22,20 @@ outputs/*
 docs
 .gstack/
 
+# .claude/ is excluded by a global gitignore on this machine, but this repo
+# is public and shares these skills — un-ignore just these paths at the
+# repo root (settings.local.json and any other .claude/ dir, e.g.
+# VC-agent/.claude/, stay local).
+!/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/remove-ai-marks/
+!/.claude/skills/_shared/
+!/.claude/skills/ceo/
+!/.claude/skills/cto/
+!/.claude/skills/cmo/
+!/.claude/skills/clo/
+!/.claude/skills/vc-agent/
+
 

@@ -10,11 +10,12 @@ Suite de agentes y skills para el rol de CMO/Head of Growth. Cubre marketing, gr
 
 ## Agentes disponibles
 
-### Marketing (7 agentes)
+### Marketing (8 agentes)
 | Agente | Cuándo usarlo |
 |---|---|
 | `@CMO/agents/marketing/content-strategy.md` | Estrategia de contenido con calendario |
 | `@CMO/agents/marketing/launch-strategy.md` | Plan de lanzamiento con canales y timing |
+| `@CMO/agents/marketing/launch-directory.md` | Directorio de sitios para publicar tu startup (beta users, backlinks, visibilidad) |
 | `@CMO/agents/marketing/landing-page.md` | Copy de landing page optimizado |
 | `@CMO/agents/marketing/cold-outreach.md` | Secuencias de outreach B2B |
 | `@CMO/agents/marketing/sales-script.md` | Script de demo y manejo de objeciones |
@@ -51,5 +52,6 @@ Suite de agentes y skills para el rol de CMO/Head of Growth. Cubre marketing, gr
 2. `@CMO/agents/brand/messaging-framework.md` — crea el messaging
 3. `@CMO/agents/marketing/landing-page.md` — optimiza la landing
 4. `@CMO/agents/growth/growth-model.md` — diseña el motor de crecimiento
-5. `@CMO/agents/marketing/launch-strategy.md` — planifica el lanzamiento
-6. `@CMO/skills/campaign-launch.md` — ejecuta con el checklist
+5. `@CMO/agents/marketing/launch-directory.md` — identifica dónde publicar la startup
+6. `@CMO/agents/marketing/launch-strategy.md` — planifica el lanzamiento
+7. `@CMO/skills/campaign-launch.md` — ejecuta con el checklist

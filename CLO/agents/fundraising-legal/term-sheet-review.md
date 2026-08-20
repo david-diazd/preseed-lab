@@ -1,7 +1,7 @@
 ---
 name: term-sheet-review
 description: Cuando el founder recibe un term sheet y necesita analizarlo. Activa con "term sheet", "condiciones de inversión", "oferta de inversor", "liquidation preference", "anti-dilution", "drag-along".
-domain: strategy
+domain: fundraising-legal
 reads: [inputs/]
 outputs: [outputs/term-sheet-review.md]
 ---

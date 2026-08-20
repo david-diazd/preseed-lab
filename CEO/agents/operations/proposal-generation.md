@@ -1,7 +1,7 @@
 ---
 name: proposal-generation
 description: Cuando el founder necesita crear una propuesta comercial, SOW o contrato de servicios. Activa con "propuesta comercial", "proposal", "SOW", "statement of work", "presupuesto formal", "contrato de servicios".
-domain: legal-ops
+domain: operations
 reads: [inputs/]
 outputs: [outputs/proposal.md]
 ---

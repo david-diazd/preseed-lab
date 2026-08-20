@@ -23,6 +23,7 @@ Before calculating any score, evaluate whether any of these automatic eliminatio
 | DB-6 | **Denial of competition** | The founder explicitly states "we have no competition" |
 | DB-7 | **Non-scalable model by nature** | The business depends on human time with no room for VC returns (1:1 services, consulting, etc.) |
 | DB-8 | **No traction after 12+ months** | No paying customer or real validation after more than a year of operation |
+| DB-9 | **Unresolved legal exposure** | Product IP not assigned to the company, or no signed/documented founder agreement (equity & vesting) among co-founders |
 
 **If there are deal-breakers:** Stop the analysis here. Show the NOT INVESTABLE verdict, list the detected deal-breakers with explanation, and give concrete steps to resolve them. Do not calculate the global score.
 
@@ -72,6 +73,7 @@ Pass the outputs of the agents you have run:
 @outputs/founder_validation.md
 @outputs/competitive_intelligence.md   ← optional
 @outputs/market_validation.md          ← optional
+@outputs/legal_red_flags.md            ← optional
 ```
 
 You can also pass the startup documents directly if you haven't run all agents — the scorer will make an approximate assessment.

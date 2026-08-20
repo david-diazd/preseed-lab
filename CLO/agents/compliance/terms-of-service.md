@@ -1,7 +1,7 @@
 ---
 name: terms-of-service
 description: Cuando el founder necesita crear o revisar los términos y condiciones de su producto. Activa con "términos y condiciones", "terms of service", "ToS", "condiciones de uso", "términos de servicio".
-domain: legal-ops
+domain: compliance
 reads: [inputs/]
 outputs: [outputs/terms-of-service.md]
 ---

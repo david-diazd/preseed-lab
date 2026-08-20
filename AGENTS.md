@@ -11,8 +11,8 @@ Herramienta para ayudar a founders a preparar su ronda Pre-Seed mediante agentes
 /outputs       → Resultados generados por los agentes (gitignored)
 /skills        → 5 skills comunes compartidas entre roles
 /CEO           → 24 agentes + 4 skills (estrategia, fundraising, legal, mercado)
-/CTO           → 13 agentes + 4 skills (producto, ingeniería, tecnología)
-/CMO           → 14 agentes + 4 skills (marketing, growth, brand)
+/CTO           → 14 agentes + 4 skills (producto, ingeniería, tecnología)
+/CMO           → 15 agentes + 4 skills (marketing, growth, brand)
 /VC-agent      → 11 agentes de simulación VC + 3 perfiles de feedback
 README.md      → Documentación principal
 ```
@@ -46,12 +46,12 @@ El usuario corre `claude` desde la raíz del repo. Para usar un agente, referenc
 | Dominio | Agentes |
 |---|---|
 | `CTO/agents/product/` | prd-writing, mvp-scoping, roadmap-planning, user-research-synthesis, feedback-synthesis |
-| `CTO/agents/engineering/` | architecture-review, tech-stack-evaluation, technical-debt, api-design, security-checklist, devops-setup, scalability-plan, technical-due-diligence |
+| `CTO/agents/engineering/` | architecture-review, tech-stack-evaluation, technical-debt, api-design, security-checklist, devops-setup, scalability-plan, technical-due-diligence, awesome-cto |
 
-### CMO (15 agentes)
+### CMO (16 agentes)
 | Dominio | Agentes |
 |---|---|
-| `CMO/agents/marketing/` | content-strategy, launch-strategy, landing-page, cold-outreach, sales-script, social-content, seo-technical |
+| `CMO/agents/marketing/` | content-strategy, launch-strategy, launch-directory, landing-page, cold-outreach, sales-script, social-content, seo-technical |
 | `CMO/agents/growth/` | growth-model, analytics-setup, pricing-strategy, partnership-strategy, lead-research |
 | `CMO/agents/brand/` | brand-positioning, messaging-framework, paid-ads-plan |
 

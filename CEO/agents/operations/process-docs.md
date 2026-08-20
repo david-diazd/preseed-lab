@@ -1,7 +1,7 @@
 ---
 name: process-docs
 description: Cuando el founder necesita documentar procesos internos para que el equipo los ejecute de forma consistente. Activa con "SOP", "proceso interno", "documentar cómo hacemos X", "manual de operaciones", "onboarding de empleados".
-domain: legal-ops
+domain: operations
 reads: [inputs/]
 outputs: [outputs/process-docs.md]
 ---
