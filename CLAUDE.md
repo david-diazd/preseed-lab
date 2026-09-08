@@ -10,16 +10,17 @@ Herramienta para ayudar a founders a preparar su ronda Pre-Seed mediante agentes
 /inputs        → Documentos del usuario (ejemplos incluidos; PDFs y XLSXs gitignored)
 /outputs       → Resultados generados por los agentes (gitignored)
 /skills        → 5 skills comunes compartidas entre roles
-/.claude/skills → Claude Code Agent Skills nativas (remove-ai-marks; routers /ceo /cto /cmo /clo /vc-agent)
+/.claude/skills → Claude Code Agent Skills nativas (remove-ai-marks; routers /ceo /cto /cmo /clo /cfo /vc-agent)
 /CEO           → 20 agentes + 4 skills (estrategia, fundraising, operaciones, mercado)
 /CTO           → 13 agentes + 4 skills (producto, ingeniería, tecnología)
 /CMO           → 14 agentes + 4 skills (marketing, growth, brand)
 /CLO           → 13 agentes + 3 skills (constitución, legal de fundraising, IP y contratos, compliance)
+/CFO           → 12 agentes + 3 skills (planning, finanzas de fundraising, reporting, análisis — genera Excel/Google Sheets editables)
 /VC-agent      → 12 agentes de simulación VC + 3 perfiles de feedback
 README.md      → Documentación principal
 ```
 
-El usuario corre `claude` desde la raíz del repo. Las referencias a agentes usan `@CEO/agents/...`, `@CTO/agents/...`, `@CMO/agents/...`, `@CLO/agents/...` y `@VC-agent/agents/...`. Los paths `inputs/` y `outputs/` resuelven desde la raíz. Alternativamente, `/ceo`, `/cto`, `/cmo`, `/clo` y `/vc-agent` invocan cualquier agente de su suite por nombre o por descripción en lenguaje natural, sin necesitar la ruta exacta.
+El usuario corre `claude` desde la raíz del repo. Las referencias a agentes usan `@CEO/agents/...`, `@CTO/agents/...`, `@CMO/agents/...`, `@CLO/agents/...`, `@CFO/agents/...` y `@VC-agent/agents/...`. Los paths `inputs/` y `outputs/` resuelven desde la raíz. Alternativamente, `/ceo`, `/cto`, `/cmo`, `/clo`, `/cfo` y `/vc-agent` invocan cualquier agente de su suite por nombre o por descripción en lenguaje natural, sin necesitar la ruta exacta.
 
 ---
 
@@ -64,6 +65,16 @@ El usuario corre `claude` desde la raíz del repo. Las referencias a agentes usa
 | `CMO/agents/marketing/` | content-strategy, launch-strategy, landing-page, cold-outreach, sales-script, social-content, seo-technical |
 | `CMO/agents/growth/` | growth-model, analytics-setup, pricing-strategy, partnership-strategy |
 | `CMO/agents/brand/` | brand-positioning, messaging-framework, paid-ads-plan |
+
+### CFO (12 agentes)
+| Dominio | Agentes |
+|---|---|
+| `CFO/agents/planning/` | business-plan, business-case, annual-budget (📊 genera Excel) |
+| `CFO/agents/fundraising-finance/` | financial-model-builder (📊 Excel), valuation-model (📊 Excel), use-of-funds, financial-due-diligence-prep |
+| `CFO/agents/reporting/` | cash-flow-forecast (📊 Excel), board-financial-pack, kpi-dashboard (📊 Excel) |
+| `CFO/agents/analysis/` | pricing-unit-economics, scenario-planning (📊 Excel) |
+
+Los agentes marcados 📊 generan un `.xlsx` real y editable (fórmulas nativas, no valores fijos), no solo un análisis en markdown — ver la convención de generación de Excel en `CFO/README.md`. El `.xlsx` resultante se puede importar directamente a Google Sheets (Archivo → Importar → Subir).
 
 ### VC-agent (12 agentes)
 | Archivo | Función |
@@ -124,6 +135,13 @@ El usuario corre `claude` desde la raíz del repo. Las referencias a agentes usa
 | `CLO/skills/incorporation-flow.md` | Flujo completo de constitución de la sociedad |
 | `CLO/skills/fundraising-legal-readiness.md` | Preparación legal antes/durante una ronda |
 | `CLO/skills/legal-health-check.md` | Auditoría legal periódica |
+
+### CFO
+| Skill | Función |
+|---|---|
+| `CFO/skills/fundraising-financial-readiness.md` | Preparación financiera completa antes de una ronda |
+| `CFO/skills/monthly-close.md` | Cierre mensual: cash flow + dashboard + board pack |
+| `CFO/skills/annual-planning-cycle.md` | Ciclo de planificación anual: business plan → presupuesto → escenarios |
 
 ### Claude Code Agent Skills (`.claude/skills/`)
 

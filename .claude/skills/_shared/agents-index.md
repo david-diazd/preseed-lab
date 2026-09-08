@@ -1,6 +1,6 @@
 # Cross-role agent index
 
-Used by the `/ceo`, `/cto`, `/cmo`, `/clo`, and `/vc-agent` router skills to match a free-text request against the right agent, including across roles. Not user-invocable directly.
+Used by the `/ceo`, `/cto`, `/cmo`, `/clo`, `/cfo`, and `/vc-agent` router skills to match a free-text request against the right agent, including across roles. Not user-invocable directly.
 
 ## CEO (`@CEO/agents/<domain>/<name>.md`)
 - fundraising/: pitch-deck, financial-model, data-room, investor-research, fundraising-email, accelerator-application, board-update, market-research, competitive-analysis
@@ -22,6 +22,12 @@ Used by the `/ceo`, `/cto`, `/cmo`, `/clo`, and `/vc-agent` router skills to mat
 - fundraising-legal/: safe-review, term-sheet-review, legal-due-diligence-prep
 - ip-contracts/: contract-review, ip-assignment-review, founder-agreement, nda-generator
 - compliance/: terms-of-service, privacy-policy, basic-compliance-checklist
+
+## CFO (`@CFO/agents/<domain>/<name>.md`)
+- planning/: business-plan, business-case, annual-budget (📊 xlsx)
+- fundraising-finance/: financial-model-builder (📊 xlsx), valuation-model (📊 xlsx), use-of-funds, financial-due-diligence-prep
+- reporting/: cash-flow-forecast (📊 xlsx), board-financial-pack, kpi-dashboard (📊 xlsx)
+- analysis/: pricing-unit-economics, scenario-planning (📊 xlsx)
 
 ## VC-agent (`@VC-agent/agents/<name>.md`)
 pitch-deck-analyst, market-analyst, financial-analyst, vc-partner, growth-expert, founder-validator, competitive-intelligence, market-validator, checklist-evaluator, global-scorer, vc-qa-simulator, legal-red-flags-analyst

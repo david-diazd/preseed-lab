@@ -64,3 +64,7 @@ Suite de agentes y skills para el rol de CEO/Founder. Cubre estrategia empresari
 5. `@CEO/agents/fundraising/data-room.md` — prepara el data room
 6. `@CEO/agents/fundraising/investor-research.md` — construye la lista
 7. `@CEO/skills/fundraising-pipeline.md` — gestiona el pipeline
+
+## Relación con CFO
+
+Los agentes de fundraising de CEO dan el análisis y la narrativa (modelo financiero, cap table, dilución). Cuando la petición es puramente numérica/financiera — construir el Excel editable del modelo, valorar la ronda, hacer un business case de una decisión, presupuesto anual, cash flow, o due diligence financiera — deriva a `@CFO/agents/` (ver `CFO/README.md`). El router `/ceo` ya hace esta redirección automáticamente si el texto libre encaja mejor con un agente de CFO.

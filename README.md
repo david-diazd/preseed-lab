@@ -6,7 +6,7 @@
 
 <p align="center">
   AI-powered toolkit to help founders build, launch, and fundraise their Pre-Seed startup.<br/>
-  72 specialized agents across CEO, CTO, CMO, and CLO roles — plus 12 VC simulation agents that give you honest investor feedback before you're in the room.
+  84 specialized agents across CEO, CTO, CMO, CLO, and CFO roles — plus 12 VC simulation agents that give you honest investor feedback before you're in the room.
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 **preseed-lab** is a clonable repo that runs specialized AI agents (via Claude Code) to help you with every aspect of building a Pre-Seed startup — from strategy and product to marketing and fundraising.
 
-Four role-based suites (**CEO**, **CTO**, **CMO**, **CLO**) cover the operational side, while **VC-agent** simulates the feedback a real investor would give you — before you're actually in the room.
+Five role-based suites (**CEO**, **CTO**, **CMO**, **CLO**, **CFO**) cover the operational side, while **VC-agent** simulates the feedback a real investor would give you — before you're actually in the room.
 
 No servers. No accounts. Just `git clone` and `claude`.
 
@@ -67,6 +67,17 @@ No servers. No accounts. Just `git clone` and `claude`.
 | **IP & Contracts** (4) | contract-review, ip-assignment-review, founder-agreement, nda-generator | Contract review, IP assignment, founder agreements, NDAs |
 | **Compliance** (3) | terms-of-service, privacy-policy, basic-compliance-checklist | ToS, privacy policy, basic regulatory compliance |
 
+### CFO — Finance (12 agents)
+
+Generates real, editable `.xlsx` files (native formulas, not static values) for the agents marked 📊 — importable straight into Google Sheets — not just markdown analysis.
+
+| Domain | Agents | What they do |
+|---|---|---|
+| **Planning** (3) | business-plan, business-case, annual-budget 📊 | Full business plan, ROI/payback on a decision, annual budget with actuals tracking |
+| **Fundraising Finance** (4) | financial-model-builder 📊, valuation-model 📊, use-of-funds, financial-due-diligence-prep | Editable financial model, pre-money valuation, use of funds, financial DD prep |
+| **Reporting** (3) | cash-flow-forecast 📊, board-financial-pack, kpi-dashboard 📊 | 13-week cash flow, board financial pack, live KPI dashboard |
+| **Analysis** (2) | pricing-unit-economics, scenario-planning 📊 | Cohort-level pricing/unit economics, downside scenario planning |
+
 ### VC-agent — Investor Simulation (12 agents)
 
 | Agent | Analyzes | Data source |
@@ -97,6 +108,7 @@ Reusable workflows that chain multiple agents or provide structured outputs:
 | **CTO** (4) | sprint-planning, incident-postmortem, tech-radar, architecture-decision-record |
 | **CMO** (4) | campaign-launch, content-calendar, performance-report, ab-test-analysis |
 | **CLO** (3) | incorporation-flow, fundraising-legal-readiness, legal-health-check |
+| **CFO** (3) | fundraising-financial-readiness, monthly-close, annual-planning-cycle |
 
 ---
 
@@ -107,7 +119,7 @@ Unlike the prompt-template skills above (referenced with `@skills/...`), `.claud
 | Skill | Función |
 |---|---|
 | [`remove-ai-marks`](.claude/skills/remove-ai-marks/SKILL.md) | Strips AI provenance marks (invisible Unicode, C2PA/EXIF/XMP metadata) from your own generated documents before sharing them — e.g. cleaning a pitch deck PDF's metadata before sending it to investors. Also offers an optional statistical rewrite pass; see the skill's `references/ethics.md` before using that layer — it exists for privacy/hygiene of your own content, not to misrepresent AI-generated work as human-written. Requires the [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) Docker service running locally (`docker compose up -d`). |
-| [`/ceo`](.claude/skills/ceo/SKILL.md), [`/cto`](.claude/skills/cto/SKILL.md), [`/cmo`](.claude/skills/cmo/SKILL.md), [`/clo`](.claude/skills/clo/SKILL.md), [`/vc-agent`](.claude/skills/vc-agent/SKILL.md) | Router commands — run with no argument to see a menu of that suite's agents, or with a name/description to jump straight to the matching agent (e.g. `/ceo pitch-deck`, or `/ceo revisa este contrato con un proveedor` — the routers redirect across suites automatically when the request matches another role better). |
+| [`/ceo`](.claude/skills/ceo/SKILL.md), [`/cto`](.claude/skills/cto/SKILL.md), [`/cmo`](.claude/skills/cmo/SKILL.md), [`/clo`](.claude/skills/clo/SKILL.md), [`/cfo`](.claude/skills/cfo/SKILL.md), [`/vc-agent`](.claude/skills/vc-agent/SKILL.md) | Router commands — run with no argument to see a menu of that suite's agents, or with a name/description to jump straight to the matching agent (e.g. `/ceo pitch-deck`, or `/ceo revisa este contrato con un proveedor` — the routers redirect across suites automatically when the request matches another role better, e.g. a finance-heavy `/ceo` request routes straight to CFO). |
 
 ---
 
@@ -186,6 +198,13 @@ Create a launch strategy using inputs/ and save to outputs/launch_plan.md
 Help me decide where to incorporate using inputs/ and save to outputs/jurisdiction-advisor.md
 ```
 
+**CFO — Build your editable financial model in Excel:**
+```
+@CFO/agents/fundraising-finance/financial-model-builder.md
+
+Build the editable financial model using inputs/ and save to outputs/financial-model.xlsx
+```
+
 **VC — Simulate an investor meeting:**
 ```
 @VC-agent/agents/vc-qa-simulator.md @VC-agent/profiles/brutal-vc.md
@@ -207,6 +226,7 @@ The VC-agent **Global Scorer** adds deal-breaker detection — if any hard block
 - **Fundraising?** Start with CEO agents (market sizing → pitch deck → financial model → data room).
 - **Incorporating or signing something?** Start with CLO agents (jurisdiction-advisor → incorporation-checklist → founder-agreement).
 - **Launching?** Start with CMO agents (brand positioning → messaging → launch strategy).
+- **Need the actual editable spreadsheet, not just an analysis?** Use CFO agents (financial-model-builder → valuation-model → use-of-funds) — they output real `.xlsx` files, importable straight into Google Sheets.
 - **Meeting investors?** Run VC-agent agents, then Global Scorer, then Q&A Simulator last.
 - Use **Brutal VC** profile when you feel ready; start with **Friendly Mentor** for your first pass.
 - Re-run agents after making changes to track improvement over time.
@@ -222,8 +242,9 @@ The VC-agent **Global Scorer** adds deal-breaker detection — if any hard block
 /CTO           → 13 agents + 4 skills (product, engineering)
 /CMO           → 14 agents + 4 skills (marketing, growth, brand)
 /CLO           → 13 agents + 3 skills (constitution, fundraising legal, IP & contracts, compliance)
+/CFO           → 12 agents + 3 skills (planning, fundraising finance, reporting, analysis — generates editable Excel/Google Sheets)
 /skills        → 5 shared skills (weekly report, SWOT, decisions, meetings, competitors)
-/.claude/skills → Native Claude Code Agent Skills (remove-ai-marks, and /ceo /cto /cmo /clo /vc-agent routers)
+/.claude/skills → Native Claude Code Agent Skills (remove-ai-marks, and /ceo /cto /cmo /clo /cfo /vc-agent routers)
 /VC-agent      → 12 investor simulation agents + 3 feedback profiles + templates
 /use-cases     → Ready-to-use prompt workflows
 README.md      → You are here

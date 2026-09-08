@@ -132,3 +132,9 @@ Para cada línea de proyección documenta:
 - **Gross margin que asume escala futura:** Las proyecciones deben mostrar el margen actual, no el marginal futuro
 - **Runway calculado con burn fijo:** El burn aumenta a medida que creces — el modelo debe reflejarlo
 - **Precisión falsa:** Proyecciones a 3 años con 2 decimales. Los inversores saben que es ficción, pero los supuestos sí importan
+
+## Related Skills
+
+- ¿El founder necesita el **archivo Excel/Google Sheets editable** de este modelo, no solo el análisis en markdown? Usa `@CFO/agents/fundraising-finance/financial-model-builder.md`.
+- Para **valoración pre-money**, **use of funds** o **due diligence financiera**, deriva a `@CFO/agents/fundraising-finance/`.
+- Para un **análisis de pricing/unit economics más profundo** (por cohorte, sensibilidad, por canal), deriva a `@CFO/agents/analysis/pricing-unit-economics.md`.

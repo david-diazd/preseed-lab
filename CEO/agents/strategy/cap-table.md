@@ -80,3 +80,8 @@ Si inputs/ está vacío, pregunta: "¿Cuántos founders son, cómo se reparte el
 - **Model 3 scenarios.** Best case (high valuation, small round), base case, worst case (lower valuation, larger round). Show the founder their ownership in each.
 - **Post-money vs pre-money SAFEs.** Post-money SAFEs (YC standard since 2018) are cleaner but more dilutive to founders because the investor's percentage is fixed regardless of other SAFEs. Make sure founders understand which type they're signing.
 - **Dead equity is a deal-breaker.** Large equity held by inactive founders, early advisors who don't contribute, or departed employees is a red flag for investors. Clean it up before fundraising.
+
+## Related Skills
+
+- Para la **valoración pre-money** que sustenta este análisis de dilución, usa `@CFO/agents/fundraising-finance/valuation-model.md`.
+- Para verificar la **revisión legal del SAFE/nota convertible** que está diluyendo, usa `@CLO/agents/fundraising-legal/safe-review.md`.
